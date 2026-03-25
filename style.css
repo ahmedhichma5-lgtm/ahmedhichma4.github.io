@@ -1,0 +1,19 @@
+ h1 {
+    font-family: 'Montserrat', sans-serif;
+    color: #A5B4FC;
+    font-size: 3.2em;
+    font-weight: 800;
+}
+
+h2 {
+    font-size: 3em;
+    color: #A5B4FC;
+    font-weight: 800;
+    font-family: 'Montserrat', sans-serif;
+}
+
+p {
+    font-family: 'Manrope', sans-serif;
+    font-size: 1.5em;
+    text-align: justify;
+}
